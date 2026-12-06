@@ -1139,7 +1139,12 @@ h3 {
 
     .about__highlights--inText {
         display: grid;
-        margin-bottom: 0;
+        margin: 1.6em 0 0;
+        padding: 28px 24px;
+        background: var(--c-white);
+        border-radius: var(--radius-lg);
+        border: 1px solid var(--c-line);
+        box-shadow: var(--shadow-sm);
     }
 
     .about__row {
