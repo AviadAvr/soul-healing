@@ -912,7 +912,12 @@ export default function Home(props) {
                   <p key={j}>{withEmphasis(para)}</p>
                 ))}
               </div>
-              <Photo src={row.image} alt={row.imageAlt} className="about__row-photo" tina={tinaField(row, "image")} />
+              <figure className="about__figure">
+                <Photo src={row.image} alt={row.imageAlt} className="about__row-photo" tina={tinaField(row, "image")} />
+                {row.caption && (
+                  <figcaption className="about__caption" data-tina-field={tinaField(row, "caption")}>{row.caption}</figcaption>
+                )}
+              </figure>
             </div>
           ))}
 

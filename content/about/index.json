@@ -15,7 +15,9 @@
         "The natural environments in which I feel most at home represent the complementary polarities of my heritage and upbringing, nourishing different aspects of myself.",
         "Misty moorland and mossy forests nurture my connection to the vibrant unseen worlds of spirit – a place where I can deeply rest my bones and soul, held by the acceptance of the earth."
       ],
-      "imageAlt": "Photo placeholder: old growth forest"
+      "image": "/static/images/forest-1.jpg",
+      "imageAlt": "Old growth forest with moss-covered trees",
+      "caption": "Coed Ty Canol / ©Andrew Warren"
     },
     {
       "paragraphs": [
@@ -23,7 +25,9 @@
         "Having lived in five countries with multinational grandparents, my personal journey is one of finding home within myself whilst building and nurturing strong and meaningful connections to the people, communities and land around me.",
         "*Healing is coming back home to yourself, getting in touch with and acting from a place of your authentic Being.*"
       ],
-      "imageAlt": "Photo placeholder: desert"
+      "image": "/static/images/desert-1.jpg",
+      "imageAlt": "Vast desert valley and mountains",
+      "caption": "Bik’at Zin / Itzik Haliwa Photography"
     }
   ],
   "cta": "Contact me"

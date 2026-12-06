@@ -476,6 +476,7 @@ h3 {
 }
 
 .card__text {
+    text-align: justify;
     color: var(--c-ink-soft);
     margin: 0 0 1.6em;
 }
@@ -853,8 +854,26 @@ h3 {
     order: 2;
 }
 
+.about__figure {
+    margin: 0;
+}
+
 .about__row-photo {
     aspect-ratio: 4 / 3;
+}
+
+/* Photo credit: small, light grey italics under the photo, aligned to the
+   photo's outer edge (right for the first row, left for the mirrored row). */
+.about__caption {
+    margin-top: 10px;
+    font-size: 0.8rem;
+    font-style: italic;
+    color: #8a948d;
+    text-align: right;
+}
+
+.about__row--reverse .about__caption {
+    text-align: left;
 }
 
 .about__cta {
@@ -908,7 +927,7 @@ h3 {
 }
 
 .approach__photo {
-    aspect-ratio: 4 / 5;
+    aspect-ratio: 4 / 3;
 }
 
 .approach__cta {
@@ -1139,6 +1158,11 @@ h3 {
     .approach__block--b .approach__text,
     .about__row--reverse .about__text {
         order: 0;
+    }
+
+    .about__caption,
+    .about__row--reverse .about__caption {
+        text-align: center;
     }
 
     .approach__block--b .approach__grid {

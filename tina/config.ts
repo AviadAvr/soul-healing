@@ -114,6 +114,11 @@ export default defineConfig({
               { type: "image", name: "image", label: "Photo" },
               {
                 type: "string",
+                name: "caption",
+                label: "Photo credit (shown under the photo)",
+              },
+              {
+                type: "string",
                 name: "imageAlt",
                 label: "Photo description",
                 description:
