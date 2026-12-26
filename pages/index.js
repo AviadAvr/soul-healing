@@ -479,6 +479,8 @@ export default function Home(props) {
         link.id = "leaflet-css";
         link.rel = "stylesheet";
         link.href = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";
+        link.integrity = "sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H";
+        link.crossOrigin = "anonymous";
         document.head.appendChild(link);
       }
       let script = document.getElementById("leaflet-js");
@@ -486,6 +488,8 @@ export default function Home(props) {
         script = document.createElement("script");
         script.id = "leaflet-js";
         script.src = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";
+        script.integrity = "sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH";
+        script.crossOrigin = "anonymous";
         script.async = true;
         document.body.appendChild(script);
       }
@@ -703,6 +707,17 @@ export default function Home(props) {
           name="twitter:image"
           content="https://soul-pathways.com/static/images/og-preview.jpg"
         />
+
+        {/* Header-style protections that GitHub Pages cannot send as real HTTP
+            headers (see SECURITY.md). Production only, so Tina's dev/visual
+            editing keeps working. */}
+        {process.env.NODE_ENV === "production" && (
+          <meta
+            httpEquiv="Content-Security-Policy"
+            content="default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://tile.jawg.io https://unpkg.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"
+          />
+        )}
+        <meta name="referrer" content="strict-origin-when-cross-origin" />
 
         <meta name="theme-color" content="#7d9b78" />
         <link rel="canonical" href={seo.canonical} />

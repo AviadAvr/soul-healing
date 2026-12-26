@@ -1,0 +1,4 @@
+Contact: mailto:yonina@soul-pathways.com
+Expires: 2027-12-26T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://soul-pathways.com/.well-known/security.txt
